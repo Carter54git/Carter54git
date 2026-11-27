@@ -22,6 +22,18 @@ Exploring web game ports, retro gaming and game preservation. Keeping classic ga
 | [reVCdos](https://github.com/Carter54git/reVCdos) | Classic gaming and retro systems. |
 | [All projects](https://github.com/Carter54git?tab=repositories) | Discover more repositories. |
 
+## 👾 PAC-MAN CONTRIBUTION ARCADE
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Carter54git/Carter54git/output/pacman-contribution-graph-dark.svg">
+  <img width="100%" alt="Pac-Man contribution animation" src="https://raw.githubusercontent.com/Carter54git/Carter54git/output/pacman-contribution-graph.svg">
+</picture>
+
+**CHOMP. CODE. REPEAT.**
+
+</div>
+
 ## ⚡ PLAYER STATS
 
 <div align="center">
