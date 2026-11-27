@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" alt="CARTER54" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1026,50:713ca5,100:21d4fd&height=220&text=CARTER54&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=GAME%20PORTS%20%2F%20RETRO%20GAMING&descAlignY=62&descSize=18"/>
+<img width="100%" alt="CARTER54" src="assets/pixel-banner.svg"/>
 
-<img alt="Welcome to my digital arcade" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1200&color=54D9FF&center=true&vCenter=true&width=600&lines=SELECT+YOUR+GAME...;Bringing+classic+games+back+to+life;Game+preservation+never+ends"/>
+<img alt="Welcome to my digital arcade" src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&pause=1200&color=54D9FF&center=true&vCenter=true&width=600&lines=SELECT+YOUR+GAME...;Bringing+classic+games+back+to+life;Game+preservation+never+ends"/>
 
 [![Followers](https://img.shields.io/github/followers/Carter54git?style=for-the-badge&color=b579f5&logo=github)](https://github.com/Carter54git?tab=followers)
 [![Stars](https://img.shields.io/github/stars/Carter54git?style=for-the-badge&color=27d7ff)](https://github.com/Carter54git)
