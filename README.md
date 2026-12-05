@@ -38,12 +38,12 @@ Exploring web game ports, retro gaming and game preservation. Keeping classic ga
 
 <div align="center">
 
-<img alt="GitHub statistics" height="165" src="https://github-readme-stats.vercel.app/api?username=Carter54git&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img alt="Top languages" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Carter54git&layout=compact&theme=tokyonight&hide_border=true"/>
+<img alt="GitHub statistics" height="165" src="https://github-stats-extended.vercel.app/api?username=Carter54git&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img alt="Top languages" height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Carter54git&layout=compact&theme=tokyonight&hide_border=true"/>
 
 <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=Carter54git&theme=tokyonight&hide_border=true"/>
 
-<img width="100%" alt="Contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=Carter54git&theme=tokyo-night&hide_border=true&area=true"/>
+<img width="100%" alt="Contribution activity" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Carter54git&theme=tokyo-night&hide_border=true&area=true"/>
 
 [![Achievements](https://img.shields.io/badge/VIEW-ACHIEVEMENTS-b579f5?style=for-the-badge&logo=github)](https://github.com/Carter54git?tab=achievements)
 
